@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "versionCode": 2000,
+  "versionName": "2.0.0",
+  "minVersionCode": 2000,
+  "force": true,
+  "fileSize": 23573740,
+  "sha256": "5693bd7e9c2c71de525f6dc6be261677cbbca464e844d6332a1bac4971db6098",
+  "createdAt": "2026-12-26T12:09:07.433665300Z",
+  "downloadUrl": "https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.0/AnYi_2.0.0_arm64-v8a_release.apk",
+  "downloadMirrors": ["https://gh-proxy.com/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.0/AnYi_2.0.0_arm64-v8a_release.apk", "https://ghfast.top/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.0/AnYi_2.0.0_arm64-v8a_release.apk", "https://mirror.ghproxy.com/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.0/AnYi_2.0.0_arm64-v8a_release.apk"],
+  "changelog": "- 优化应用稳定性与体验",
+  "signature": "MEUCIASX1sc7bHDBWAUeYctOWxBm7NI2fBkMSNLUAZIAc/EGAiEAjgjWbBPnoOYBSMC8e8to3sZd3ny5F90EAf2/WOYHJT8="
+}
