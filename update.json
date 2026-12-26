@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "versionCode": 2001,
-  "versionName": "2.0.1",
-  "minVersionCode": 2001,
+  "versionCode": 2002,
+  "versionName": "2.0.2",
+  "minVersionCode": 2002,
   "force": true,
   "fileSize": 23576853,
-  "sha256": "face03f82dad5d714e956a88926300a7e1bce7ced6608d7e106e93117c10b0d2",
-  "createdAt": "2026-12-26T12:23:06.355771600Z",
-  "downloadUrl": "https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.1/AnYi_2.0.1_arm64-v8a_release.apk",
-  "downloadMirrors": ["https://gh-proxy.com/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.1/AnYi_2.0.1_arm64-v8a_release.apk", "https://ghfast.top/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.1/AnYi_2.0.1_arm64-v8a_release.apk", "https://mirror.ghproxy.com/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.1/AnYi_2.0.1_arm64-v8a_release.apk"],
-  "changelog": "- 优化顶部搜索栏点击体验\n- 优化设置页顶部信息展示",
-  "signature": "MEQCICSvNpF0UaG9S/YJAPvMimdVt7dg1uAU4jMWaBxYonKLAiB+CZDl1PHhrTLHCLS/N0oKaTGM23dYK4gIQys0XtxsEA=="
+  "sha256": "98f6b9bed221efbc76352f88539c00e1fda63e51bae90ce42f55aceeeaff211d",
+  "createdAt": "2026-12-26T12:36:25.298556300Z",
+  "downloadUrl": "https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.2/AnYi_2.0.2_arm64-v8a_release.apk",
+  "downloadMirrors": ["https://gh-proxy.com/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.2/AnYi_2.0.2_arm64-v8a_release.apk", "https://ghproxy.net/https://github.com/tjh1234567890/anyi-update/releases/download/v2.0.2/AnYi_2.0.2_arm64-v8a_release.apk"],
+  "changelog": "- 优化更新检测与下载节点体验\n- 优化顶部搜索栏与设置页展示",
+  "signature": "MEUCIQCOYQLwckHfOBo3B/+0S8Io/QnIxlq51SX8XGIyISYlSwIgXI/ys7jBNSfFSRxf2uVOSJTBECCdFpa7CsM38BlwxKU="
 }
